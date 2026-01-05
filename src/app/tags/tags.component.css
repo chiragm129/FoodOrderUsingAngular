@@ -1,0 +1,19 @@
+div{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+div a{
+    background-color: #cebfbf;
+    padding: .3rem 1rem;
+    margin: .2rem .15rem;
+    border-radius: 10rem;
+    color:rgb(46, 46, 188);
+    font-weight: 600;
+    opacity: 0.8;
+}
+
+div a:hover{
+    opacity: 1;
+    cursor: pointer;
+}

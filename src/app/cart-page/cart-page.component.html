@@ -1,0 +1,37 @@
+<app-not-found [visible]="!cart || cart.items.length <= 0" notFoundMessage="Uh Oh! You don't have any food orders"
+    resetLinkText="Go to Homepage!"></app-not-found>
+<div *ngIf="cart && cart.items.length > 0" class="container">
+    <ul>
+        <li *ngFor="let cartItem of cart.items">
+            <div>
+                <img [src]="cartItem.food.imageUrl" [alt]="cartItem.food.name">
+            </div>
+            <div>
+                <a routerLink="/food/{{cartItem.food.id}}">
+                    {{ cartItem.food.name }}
+                </a>
+            </div>
+            <div>
+                <select [(ngModel)]="cartItem.quantity" (change)="changeQuantity(cartItem, cartItem.quantity)">
+                    <option *ngFor="let qty of [1,2,3,4,5]" [ngValue]="qty">{{ qty }}</option>
+                </select>
+            </div>
+            <div>
+                {{ cartItem.price | currency }}
+            </div>
+            <div>
+                <button class="remove-button" (click)="removeFromCart(cartItem)">
+                    Remove
+                </button>
+            </div>
+        </li>
+    </ul>
+    <div class="cart">
+        <div>
+            <div class="food-count">{{cart.totalCount}}</div>
+            <div class="total-price">{{cart.totalPrice | currency}}</div>
+        </div>
+        
+        <a routerLink="/checkout">PLACE ORDER</a>
+    </div>
+</div>
