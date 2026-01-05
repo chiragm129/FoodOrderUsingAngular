@@ -34,9 +34,10 @@ Backend integration can be added in the future if required.
 
 > Screenshots are added directly to the README using GitHub assets  
 > (without including images inside the source code folders)
-<img width="1920" height="1080" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/e4c21fe9-da19-48be-95be-878ce6bd2011" />
-<img width="1920" height="1080" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/aef40011-bf34-4249-8836-55f46194ee76" />
-<img width="1920" height="1080" alt="Screenshot (43)" src="https://github.com/user-attachments/assets/2b13c1ed-603d-4b10-ad8b-3cb196949272" />
+> <img width="1818" height="884" alt="Screenshot 2026-01-05 122701" src="https://github.com/user-attachments/assets/5ab9b179-8f72-48c4-9688-97bffba8c84a" />
+<img width="1655" height="618" alt="Screenshot 2026-01-05 122723" src="https://github.com/user-attachments/assets/11f5965f-5bad-43cd-96a8-e56dd46633bc" />
+<img width="814" height="752" alt="Screenshot 2026-01-05 122740" src="https://github.com/user-attachments/assets/168bdf62-083c-44f8-b163-a76d882ba8b8" />
+
 
 ---
 
@@ -64,6 +65,4 @@ This application is **partially responsive** and optimized mainly for **desktop 
 Mobile responsiveness improvements can be added in future versions.
 
 ---
-
-## 📂 Project Structure
 
