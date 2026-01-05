@@ -1,59 +1,69 @@
-# Foodorder
+# 🍔 Food Ordering Website (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
+A **frontend-focused Food Ordering Web Application** built using **Angular**, created mainly for **learning and practice**.  
+The application includes **dynamic search**, **tag-based filtering**, **cart functionality**, and a **dummy Google Pay (GPay) payment flow**.
 
-## Development server
+Backend integration can be added in the future if required.
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## 🚀 Features
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- 🔍 **Dynamic Search**
+  - Real-time search food items by name
+  - Client-side filtering using Angular
 
-## Code scaffolding
+- 🏷️ **Tag-Based Filtering**
+  - Filter food items using category tags (Veg, Non-Veg, Snacks, etc.)
+  - Improves browsing experience
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- 🛒 **Cart Functionality**
+  - Add and remove food items
+  - Update quantity
+  - Dynamic total price calculation
+  - Place Order
 
-```bash
-ng generate component component-name
-```
+- 💳 **Dummy Payment Gateway (GPay)**
+  - Simulated Google Pay flow
+  - Implemented for **learning/demo purposes only**
+  - No real transaction involved
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## 🖥️ UI Preview
 
-## Building
+> Screenshots are added directly to the README using GitHub assets  
+> (without including images inside the source code folders)
+<img width="1920" height="1080" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/e4c21fe9-da19-48be-95be-878ce6bd2011" />
+<img width="1920" height="1080" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/aef40011-bf34-4249-8836-55f46194ee76" />
+<img width="1920" height="1080" alt="Screenshot (43)" src="https://github.com/user-attachments/assets/2b13c1ed-603d-4b10-ad8b-3cb196949272" />
 
-To build the project run:
+---
 
-```bash
-ng build
-```
+## 🛠️ Tech Stack
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### Frontend
+- **Angular**
+- TypeScript
+- HTML
+- CSS
 
-## Running unit tests
+### Backend
+- ❌ Not implemented currently  
+- ✔ Can be added in future (Node.js / .NET / Java)
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+### Payment
+- Dummy Google Pay simulation (frontend only)
 
-```bash
-ng test
-```
+---
 
-## Running end-to-end tests
+## 📱 Responsiveness Status
 
-For end-to-end (e2e) testing, run:
+⚠️ **Note:**  
+This application is **partially responsive** and optimized mainly for **desktop screens**.  
+Mobile responsiveness improvements can be added in future versions.
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## 📂 Project Structure
 
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
